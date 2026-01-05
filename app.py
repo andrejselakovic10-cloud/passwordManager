@@ -1,4 +1,4 @@
-5
+
 collectionOfPasswords = {
 
 }
@@ -38,6 +38,6 @@ while True:
         del collectionOfPasswords[account]
     elif control == "5":
         break
-
+    
 
     
